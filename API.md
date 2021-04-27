@@ -17,6 +17,8 @@ PueblosEvent_ClaimTeleportTo | True | Called when a player teleports to a claim
 PueblosEvent_CommandExecuted | False | Called when a pueblos "/pueblos <cmd>" command is executed
 PueblosEvent_MemberLeave | True | Called when a member leaves a claim
 
+*Tip*: If an event is cancellable, when it is cancelled by any means, a message will be sent out to the executor that an external force has caused this action to fail. To disable this message, simply call the `setSendCancelledMessage` and set the variable to `false`. Here you can send your own message if you wish.
+
 #### Commands
 With Pueblos, you are able to extend the command library by registering your own sub command.
 Lets for example try to add `link` into the list of commands, creating `/pueblos link`.  
