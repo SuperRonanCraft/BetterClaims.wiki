@@ -2,3 +2,6 @@
 ***
 ## Getting Started 
    * [Config](Config)
+***
+## Other Resources
+   * [Permissions](Permissions)
