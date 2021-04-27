@@ -89,7 +89,7 @@ public class ReloadListener implements Listener {
     }
 
     @EventHandler
-    void reload(RTP_CommandEvent e) {
+    void reload(PueblosEvent_CommandExecuted e) {
         if (e.getCommand() instanceof CmdReload)
             AddonCommands.load();
     }
