@@ -4,3 +4,6 @@ This wiki will help you on how to modify Pueblos claims, create admin claims and
 
 ## Getting Started 
    * [Config](Config): Learn the configuration file.
+
+## Other Resources
+   * [Permissions](Permissions): View the full list of permissions
