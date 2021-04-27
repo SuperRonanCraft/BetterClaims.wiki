@@ -1,3 +1,6 @@
-Welcome to the Pueblos wiki!
+Welcome to the Official wiki of **[Pueblos](https://www.spigotmc.org/resources/peublos.91255/)**!  
 
-This wiki will be updated very soon!
+This wiki will help you on how to modify Pueblos claims, create admin claims and create a seamless experience for your users!
+
+## Getting Started 
+   * [Config](Config): Learn the configuration file.
