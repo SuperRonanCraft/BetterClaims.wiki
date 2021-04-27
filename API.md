@@ -7,14 +7,15 @@ Pueblos does not currently have an online maven repository, so this will need to
 #### Events
 Events are implemented right into the Bukkit API. Just use a Listener class and `@EventHandler` to listen to these events.
 
-Event | Description  
----|---  
-PueblosEvent_ClaimCreate | Called when a claim is attempting to be created and called when a claim is created successfully 
-PueblosEvent_ClaimDelete | Called when a claim is deleted
-PueblosEvent_ClaimResize | Called when a claim is resized
-PueblosEvent_ClaimTeleportTo | Called when a player teleports to a claim
-PueblosEvent_CommandExecuted | Called when a pueblos "/pueblos <cmd>" command is executed
-PueblosEvent_MemberLeave | Called when a member leaves a claim
+Event | Cancellable | Description  
+---|---|---  
+PueblosEvent_ClaimAttemptCreate | True | Called when a claim attempting to be created 
+PueblosEvent_ClaimCreate | False | Called when a claim is successfully created 
+PueblosEvent_ClaimDelete | False | Called when a claim is deleted
+PueblosEvent_ClaimResize | True | Called when a claim is resized
+PueblosEvent_ClaimTeleportTo | True | Called when a player teleports to a claim
+PueblosEvent_CommandExecuted | False | Called when a pueblos "/pueblos <cmd>" command is executed
+PueblosEvent_MemberLeave | True | Called when a member leaves a claim
 
 #### Commands
 With Pueblos, you are able to extend the command library by registering your own sub command.
