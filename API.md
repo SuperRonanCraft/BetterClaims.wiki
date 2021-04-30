@@ -8,14 +8,16 @@ Pueblos does not currently have an online maven repository, so this will need to
 Events are implemented right into the Bukkit API. Just use a Listener class and `@EventHandler` to listen to these events.
 
 Event | Cancellable | Description  
----|---|---  
-PueblosEvent_ClaimAttemptCreate | True | Called when a claim attempting to be created 
-PueblosEvent_ClaimCreate | False | Called when a claim is successfully created 
-PueblosEvent_ClaimDelete | False | Called when a claim is deleted
-PueblosEvent_ClaimResize | True | Called when a claim is resized
-PueblosEvent_ClaimTeleportTo | True | Called when a player teleports to a claim
-PueblosEvent_CommandExecuted | False | Called when a pueblos "/pueblos <cmd>" command is executed
-PueblosEvent_MemberLeave | True | Called when a member leaves a claim
+---|---|---|---  
+PueblosEvent_ClaimAttemptCreate | True | Called when a claim is attempting to be created (being checked if could be created) | `1.2.0`
+PueblosEvent_ClaimCreate | False | Called when a claim is successfully created | `1.2.0`
+PueblosEvent_ClaimDelete | False | Called when a claim is deleted | `1.2.0`
+PueblosEvent_ClaimResize | True | Called when a claim is resized | `1.2.0`
+PueblosEvent_ClaimTeleportTo | True | Called when a player teleports to a claim | `1.2.0`
+~~PueblosEvent_ClaimWalkedIn~~ | ~~False~~ | ~~Called when a player walks into a claim~~ | ~~`1.2.0`~~
+~~PueblosEvent_ClaimWalkedOut~~ | ~~False~~ | ~~Called when a player walks out of a claim~~ | ~~`1.2.0`~~
+PueblosEvent_CommandExecuted | False | Called when a pueblos "/pueblos <cmd>" command is executed | `1.2.0`
+PueblosEvent_MemberLeave | True | Called when a member leaves a claim | `1.2.0`
 
 *Tip*: If an event is cancellable, when it is cancelled by any means, a message will be sent out to the executor that an external force has caused this action to fail. To disable this message, simply call the `setSendCancelledMessage` and set the variable to `false`. Here you can send your own message if you wish.
 
