@@ -14,8 +14,8 @@ PueblosEvent_ClaimCreate | False | Called when a claim is successfully created |
 PueblosEvent_ClaimDelete | False | Called when a claim is deleted | `1.2.0`  
 PueblosEvent_ClaimResize | True | Called when a claim is resized | `1.2.0`   
 PueblosEvent_ClaimTeleportTo | True | Called when a player teleports to a claim | `1.2.0`  
-~~PueblosEvent_ClaimWalkedIn~~ | ~~False~~ | ~~Called when a player walks into a claim~~ | `1.2.0`  
-~~PueblosEvent_ClaimWalkedOut~~ | ~~False~~ | ~~Called when a player walks out of a claim~~ | `1.2.0`  
+PueblosEvent_ClaimWalkedIn | False | Called when a player walks into a claim | `1.2.1`  
+PueblosEvent_ClaimWalkedOut | False | Called when a player walks out of a claim | `1.2.1`  
 PueblosEvent_CommandExecuted | False | Called when a pueblos "/pueblos <cmd>" command is executed | `1.2.0`  
 PueblosEvent_MemberLeave | True | Called when a member leaves a claim | `1.2.0`
 
