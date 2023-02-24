@@ -1,6 +1,6 @@
-Welcome to the Official wiki of **[Pueblos](https://www.spigotmc.org/resources/peublos.91255/)**!  
+Welcome to the Official wiki of **[BetterClaims](https://www.spigotmc.org/resources/betterclaims.91255/)**!  
 
-This wiki will help you on how to modify Pueblos claims, create admin claims and create a seamless experience for your users!
+This wiki will help you on how to modify BetterClaims, like creating admin claims and create a seamless experience for your users!
 
 ## Getting Started 
    * [Config](Config): Learn the configuration file.
@@ -9,4 +9,4 @@ This wiki will help you on how to modify Pueblos claims, create admin claims and
    * [Permissions](Permissions): View the full list of permissions
 
 ## Other
-   * [API](API): Learn how to use the internal API that Pueblos supplies
+   * [API](API): Learn how to use the internal API that BetterClaims supplies
