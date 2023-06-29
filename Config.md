@@ -25,6 +25,16 @@ Claim limitations and options
   The maximum size a claim can be, default 256, minimum is 10
 - #### MaxDepth ####
   The depth which claims will protect up to (this allows players to cave mine beneath bases)
+- ### WorldsEnabled ###
+  List of a worlds you want to enable claiming in
+```yaml
+WorldsEnabled:
+- world
+- world_nether
+- creative_world
+```
+- ### MaxClaims ###
+  Amount of claims a player can have at one time
 
 ---
 ### Global ###
